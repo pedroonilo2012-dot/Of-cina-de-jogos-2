@@ -1,0 +1,9 @@
+{
+  "name": "oficina-mcp-cloud-server",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {"check": "node --check server.mjs", "start": "node server.mjs"},
+  "dependencies": {"ws": "^8.18.0"}
+}

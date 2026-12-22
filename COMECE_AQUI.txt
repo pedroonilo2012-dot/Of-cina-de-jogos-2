@@ -1,0 +1,45 @@
+OFICINA DE JOGOS — VERSÃO 2.0 CLOUD
+
+O QUE MUDA
+- A Oficina continua hospedada no Netlify (index.html).
+- O servidor MCP continua no Render.
+- O projeto passa a ter uma cópia persistente no GitHub.
+- Quando a Oficina conecta, baixa o projeto da nuvem.
+- Quando o projeto é salvo no editor, envia a cópia atualizada para o GitHub.
+- Com o editor fechado, o Claude pode ler e alterar a cópia na nuvem pelas ferramentas MCP.
+- Ao abrir e conectar a Oficina novamente, ela baixa as alterações feitas pelo Claude.
+
+ATENÇÃO
+Esta é uma versão nova de código, ainda precisa ser publicada no repositório e configurada no Render/Netlify antes de funcionar. Não substitua nada até seguir as etapas orientadas no chat.
+
+ARQUIVOS
+- index.html: publicar no Netlify como index.html.
+- server.mjs: servidor MCP Cloud para Render.
+- package.json: dependências e comandos.
+- render.yaml: variáveis esperadas no Render.
+
+VARIÁVEIS DO RENDER
+- MCP_TOKEN: manter o token MCP atual (se ele já tiver sido exposto, trocar por um novo).
+- GITHUB_TOKEN: fine-grained personal access token com acesso somente ao repositório Oficina-de-jogos e permissão Contents: Read and write.
+- GITHUB_REPO: dono/nome-do-repositorio no formato conta/repositorio.
+- GITHUB_BRANCH: main (ajustar se o branch padrão tiver outro nome).
+- GITHUB_PROJECT_PATH: oficina-cloud/project.json (pode manter esse padrão).
+
+ENDPOINTS
+- MCP: https://SEU-SERVIDOR/mcp
+- Ponte: wss://SEU-SERVIDOR/bridge
+- Saúde: https://SEU-SERVIDOR/health
+- Sincronização: https://SEU-SERVIDOR/cloud/project (uso interno da Oficina)
+
+FERRAMENTAS MCP
+project_summary, list_objects, create_object, create_primitive_3d, create_tree,
+update_object, delete_object, add_quest, add_inventory_item, create_scene,
+set_script, cloud_project_read e cloud_project_replace.
+
+LIMITES E CUIDADOS
+- O Claude trabalha sobre a cópia JSON do projeto no GitHub quando o editor está fechado.
+- As alterações aparecem no editor quando ele for aberto e sincronizado novamente.
+- O token GitHub nunca deve ser colocado no HTML, no Netlify ou enviado no chat; ele fica somente nas variáveis secretas do Render.
+- O token MCP é usado no conector Claude e no campo de conexão da Oficina.
+- cloud_project_replace substitui o projeto inteiro; use com cuidado e mantenha backup.
+- Scripts escritos pela IA devem ser revisados antes de executar o jogo.
