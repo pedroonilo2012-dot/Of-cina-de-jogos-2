@@ -5328,7 +5328,7 @@
   ],
   "anims": [],
   "projId": "pmy0dhmbyr4sq",
-  "savedAt": 1798045292013,
+  "savedAt": 1798045300229,
   "gameData": {
     "inventory": [],
     "quests": [],
@@ -5338,5 +5338,10 @@
       "damage": 15
     },
     "variables": {}
+  },
+  "audio": {
+    "clips": [],
+    "rules": [],
+    "mix": {}
   }
 }
