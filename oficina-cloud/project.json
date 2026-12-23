@@ -4994,27 +4994,7 @@
     "text": ""
   },
   "ui": {
-    "els": [
-      {
-        "id": "inventario",
-        "kind": "html",
-        "x": 20,
-        "y": 20,
-        "clicks": {},
-        "html": "<button data-toggle>Inventário</button><div class=\"panel\" hidden><span>Espada</span><span>Chave</span><span>Poção</span></div>"
-      },
-      {
-        "id": "CRIAR-BLOCO",
-        "kind": "button",
-        "text": "CRIAR BLOCO",
-        "x": 300,
-        "y": 20,
-        "style": {},
-        "clicks": {
-          "CRIAR-BLOCO": "async () => {\n  const x = Math.round(Math.random() * 400);\n  await Oficina.addObject(\"Novo\", x, 80, 30, 30, {color: \"#1e90ff\"});\n}"
-        }
-      }
-    ],
+    "els": [],
     "css": {}
   }
 }
