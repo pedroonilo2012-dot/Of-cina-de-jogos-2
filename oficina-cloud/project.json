@@ -4991,7 +4991,7 @@
     "js": "Oficina.addButton(\"INVENTÁRIO\", 20, 20);\nOficina.addObject(\"Caixa\", 100, 100, 50, 50);\nOficina.save();",
     "html": "",
     "css": "",
-    "text": "await Oficina.addObject(\"Bloco\", 100, 120, 50, 50, {color: \"#ff0000\"});\n\nOficina.addInventory([\"Espada\", \"Chave\", \"Poção\"], 20, 20);\n\nOficina.addButton(\"CRIAR BLOCO\", 300, 20, async () => {\n  const x = Math.round(Math.random() * 400);\n  await Oficina.addObject(\"Novo\", x, 80, 30, 30, {color: \"#1e90ff\"});\n});\n\nconsole.log(\"Teste concluído!\");"
+    "text": ""
   },
   "ui": {
     "els": [
