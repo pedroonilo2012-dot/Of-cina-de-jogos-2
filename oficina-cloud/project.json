@@ -3456,7 +3456,8 @@
               "alvo": "jogador"
             }
           ],
-          "code": ""
+          "code": "",
+          "tint": "#3b1d60"
         },
         {
           "name": "chao",
