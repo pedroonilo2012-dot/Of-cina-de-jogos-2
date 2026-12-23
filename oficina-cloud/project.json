@@ -4855,7 +4855,20 @@
           "code": "",
           "tint": "#1e90ff"
         }
-      ]
+      ],
+      "mid": "muw3wbjn",
+      "world": "mhnm0g88",
+      "env": {
+        "weather": "limpo",
+        "force": 0.6,
+        "wind": 1,
+        "day": 0,
+        "sound": ""
+      },
+      "size": {
+        "w": 1920,
+        "h": 320
+      }
     },
     {
       "dim": 3,
@@ -4956,11 +4969,37 @@
           "code": "",
           "tipo": "Area"
         }
-      ]
+      ],
+      "mid": "m1877en8",
+      "world": "mhnm0g88",
+      "env": {
+        "weather": "limpo",
+        "force": 0.6,
+        "wind": 1,
+        "day": 0,
+        "sound": ""
+      },
+      "size": {
+        "w": 700,
+        "h": 700
+      }
     },
     {
       "dim": 2,
-      "objs": []
+      "objs": [],
+      "mid": "mpsbev69",
+      "world": "mhnm0g88",
+      "env": {
+        "weather": "limpo",
+        "force": 0.6,
+        "wind": 1,
+        "day": 0,
+        "sound": ""
+      },
+      "size": {
+        "w": 1920,
+        "h": 320
+      }
     }
   ],
   "models": {},
@@ -5000,5 +5039,24 @@
   "ui": {
     "els": [],
     "css": {}
+  },
+  "worlds": [
+    {
+      "id": "mhnm0g88",
+      "name": "Meu mundo"
+    }
+  ],
+  "anims": [],
+  "projId": "pmy0dhmbyr4sq",
+  "savedAt": 1798044866648,
+  "gameData": {
+    "inventory": [],
+    "quests": [],
+    "combat": {
+      "playerHP": 100,
+      "playerMaxHP": 100,
+      "damage": 15
+    },
+    "variables": {}
   }
 }
