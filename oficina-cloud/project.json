@@ -3699,6 +3699,23 @@
           "blocks": [],
           "code": "",
           "tint": "#46a758"
+        },
+        {
+          "name": "bloco1",
+          "sprite": "grama",
+          "x": 256,
+          "y": 256,
+          "z": 0,
+          "w": 32,
+          "h": 32,
+          "d": 32,
+          "solid": true,
+          "grav": false,
+          "shape": "caixa",
+          "blocks": [],
+          "code": "",
+          "tile": 1,
+          "tipo": "StaticBody"
         }
       ]
     },
