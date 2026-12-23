@@ -4379,5 +4379,12 @@
       "jump": " "
     },
     "game": {}
+  },
+  "codeDraft": {
+    "lang": "js",
+    "js": "Oficina.addButton(\"INVENTÁRIO\", 20, 20);\nOficina.addObject(\"Caixa\", 100, 100, 50, 50);\nOficina.save();",
+    "html": "",
+    "css": "",
+    "text": ""
   }
 }
