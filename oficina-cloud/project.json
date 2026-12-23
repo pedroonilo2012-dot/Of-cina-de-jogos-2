@@ -1160,17 +1160,17 @@
           "name": "Kaito",
           "sprite": "mcp_f9690dc7a8",
           "x": 100,
-          "y": 256,
+          "y": 240,
           "z": 0,
           "w": 32,
-          "h": 32,
+          "h": 48,
           "d": 32,
           "solid": true,
           "grav": true,
           "shape": "caixa",
           "blocks": [],
           "code": "",
-          "tint": "#0f766e"
+          "tint": "#6d28d9"
         }
       ]
     },
