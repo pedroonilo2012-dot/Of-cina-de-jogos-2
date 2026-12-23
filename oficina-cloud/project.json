@@ -2367,7 +2367,7 @@
         ]
       ]
     },
-    "mcp_3a8b0aedfd": {
+    "mcp_plataforma7": {
       "fps": 6,
       "frames": [
         [
@@ -2831,12 +2831,12 @@
           "tint": "#46a758"
         },
         {
-          "name": "plataforma6",
-          "sprite": "mcp_3a8b0aedfd",
-          "x": 760,
-          "y": 100,
+          "name": "plataforma7",
+          "sprite": "mcp_plataforma7",
+          "x": 890,
+          "y": 160,
           "z": 0,
-          "w": 64,
+          "w": 80,
           "h": 16,
           "d": 32,
           "solid": true,
