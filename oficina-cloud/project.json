@@ -3682,6 +3682,22 @@
           "blocks": [],
           "code": "",
           "tint": "#46a758"
+        },
+        {
+          "name": "plataforma82",
+          "sprite": "mcp_plataforma8",
+          "x": 1064,
+          "y": 112,
+          "z": 0,
+          "w": 64,
+          "h": 16,
+          "d": 32,
+          "solid": true,
+          "grav": false,
+          "shape": "caixa",
+          "blocks": [],
+          "code": "",
+          "tint": "#46a758"
         }
       ]
     },
