@@ -8169,7 +8169,18 @@
         "description": "Arma inicial do jogador"
       }
     ],
-    "quests": [],
+    "quests": [
+      {
+        "id": "mcp_quest_bc6f6b781d",
+        "title": "Limpar a arena",
+        "description": "",
+        "objective": "Eliminar os inimigos",
+        "target": 2,
+        "progress": 0,
+        "status": "active",
+        "reward": ""
+      }
+    ],
     "combat": {
       "playerHP": 100,
       "playerMaxHP": 100,
