@@ -8470,6 +8470,13 @@
         "quantity": 1,
         "type": "weapon",
         "description": "Arma inicial do jogador"
+      },
+      {
+        "id": "mcp_item_11929c3a49",
+        "name": "Munição",
+        "quantity": 30,
+        "type": "consumable",
+        "description": ""
       }
     ],
     "quests": [],
