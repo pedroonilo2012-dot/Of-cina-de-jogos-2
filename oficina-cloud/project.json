@@ -8264,6 +8264,26 @@
           "rx": 0,
           "ry": 0,
           "rz": 0
+        },
+        {
+          "name": "cobertura11",
+          "sprite": "mat_caixa",
+          "x": 170,
+          "y": 80,
+          "z": 0,
+          "w": 48,
+          "h": 48,
+          "d": 40,
+          "solid": true,
+          "grav": false,
+          "shape": "caixa",
+          "blocks": [],
+          "code": "",
+          "kind3d": "mesh",
+          "tint": "#8b5a2b",
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
         }
       ],
       "mid": "m1877en8",
