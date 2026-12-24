@@ -7925,8 +7925,8 @@
         {
           "name": "cobertura21",
           "sprite": "mat_caixa",
-          "x": 260,
-          "y": 200,
+          "x": 264,
+          "y": 168,
           "z": 0,
           "w": 48,
           "h": 48,
@@ -8158,7 +8158,7 @@
   ],
   "anims": [],
   "projId": "pmy0dhmbyr4sq",
-  "savedAt": 1798131381690,
+  "savedAt": 1798131390648,
   "gameData": {
     "inventory": [
       {
@@ -8169,18 +8169,7 @@
         "description": "Arma inicial do jogador"
       }
     ],
-    "quests": [
-      {
-        "id": "mcp_quest_bc6f6b781d",
-        "title": "Limpar a arena",
-        "description": "",
-        "objective": "Eliminar os inimigos",
-        "target": 2,
-        "progress": 0,
-        "status": "active",
-        "reward": ""
-      }
-    ],
+    "quests": [],
     "combat": {
       "playerHP": 100,
       "playerMaxHP": 100,
