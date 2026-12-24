@@ -8461,7 +8461,7 @@
   ],
   "anims": [],
   "projId": "pmy0dhmbyr4sq",
-  "savedAt": 1798131400780,
+  "savedAt": 1798131405661,
   "gameData": {
     "inventory": [
       {
@@ -8484,5 +8484,9 @@
     "clips": [],
     "rules": [],
     "mix": {}
+  },
+  "story": {
+    "dialogs": [],
+    "lang": "pt"
   }
 }
